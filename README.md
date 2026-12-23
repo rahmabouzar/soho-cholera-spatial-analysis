@@ -26,7 +26,7 @@ The scan statistic points to a strong concentration of deaths. Moran's I measure
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/soho-cholera-spatial-analysis.git
+git clone https://github.com/rahmabouzar/soho-cholera-spatial-analysis.git
 cd soho-cholera-spatial-analysis
 pip install -r requirements.txt
 python run.py
