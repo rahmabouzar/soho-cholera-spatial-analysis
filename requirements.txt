@@ -1,0 +1,6 @@
+geopandas
+libpysal
+esda
+scikit-learn
+scipy
+numpy
